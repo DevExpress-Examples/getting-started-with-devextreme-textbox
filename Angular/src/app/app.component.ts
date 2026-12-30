@@ -1,12 +1,12 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 import notify from 'devextreme/ui/notify';
-import { DxTextBoxModule, DxTextBoxTypes } from 'devextreme-angular/ui/text-box';
+import { DxTextBoxModule } from 'devextreme-angular';
+import type { DxTextBoxTypes } from 'devextreme-angular/ui/text-box';
 
 @Component({
   selector: 'app-root',
   imports: [DxTextBoxModule],
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
