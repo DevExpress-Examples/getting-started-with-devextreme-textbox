@@ -1,6 +1,6 @@
 import { useCallback, useState } from 'react';
 import './App.css';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import TextBox from 'devextreme-react/text-box';
 import type { TextBoxTypes } from 'devextreme-react/text-box';
 import notify from 'devextreme/ui/notify';
