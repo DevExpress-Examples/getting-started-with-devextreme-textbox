@@ -9,7 +9,7 @@
 
 This repository stores the code examples of the TextBox component for the [Getting Started with TextBox](https://js.devexpress.com/Documentation/Guide/UI_Components/TextBox/Getting_Started_with_TextBox/) tutorial. This tutorial explains how to create a TextBox, configure the input mode, specify a label or placeholder, and handle keyboard events.
 
-![DevExtreme TextBox - Getting Started](images/textbox.gif)
+<div align="center"><img src="images/textbox.gif" /></div>
 
 ## Files to Review
 
