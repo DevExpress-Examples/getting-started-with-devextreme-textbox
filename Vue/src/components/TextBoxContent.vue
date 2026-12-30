@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref } from 'vue';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import { DxTextBox } from 'devextreme-vue/text-box';
 import type { DxTextBoxTypes } from 'devextreme-vue/text-box';
 import notify from 'devextreme/ui/notify';
